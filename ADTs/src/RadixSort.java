@@ -37,7 +37,6 @@ public class RadixSort {
                 for (int j = 0; j < llArr.length; j++) {
                     while (!llArr[j].isEmpty()) {
                         nums[count] = llArr[j].removeFirst();
-
                         count++;
                     }
                 }

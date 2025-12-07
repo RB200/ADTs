@@ -120,7 +120,6 @@ public class Huffman {
         System.out.printf("Compression ratio: %.3f", (code.length()/(inputLength*8.0)));
         System.out.println();
         System.out.println();
-
     }
     // Main method
     public static void main(String[] args) throws Exception {

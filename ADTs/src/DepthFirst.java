@@ -16,6 +16,7 @@ public class DepthFirst {
             return "" + value;
         }
     }
+
     public static void main(String[] args) throws Exception{
         Scanner scan = new Scanner(new File("input.txt"));
         int numSubtrees = scan.nextInt();
